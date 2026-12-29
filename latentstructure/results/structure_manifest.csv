@@ -1,0 +1,60 @@
+accession,protein,family,pdb,chain,resolution,sequence_length,common_residues
+P69905,Hemoglobin alpha,globin,1IRD,A,1.25,141,140
+P69905,Hemoglobin alpha,globin,2DN1,A,1.25,141,140
+P69905,Hemoglobin alpha,globin,2DN2,A,1.25,141,140
+P69905,Hemoglobin alpha,globin,2DN3,A,1.25,141,140
+P68871,Hemoglobin beta,globin,7DY4,B,1.3,146,146
+P68871,Hemoglobin beta,globin,6KA9,B,1.4,146,146
+P68871,Hemoglobin beta,globin,6LCW,B,1.4,146,146
+P68871,Hemoglobin beta,globin,6LCX,B,1.4,146,146
+P02768,Albumin,albumin,9IK6,A,1.69,585,548
+P02768,Albumin,albumin,6YG9,A,1.89,585,548
+P02768,Albumin,albumin,1N5U,A,1.9,585,548
+P02768,Albumin,albumin,9IK7,A,1.97,585,548
+P02766,Transthyretin,transthyretin,8C86,A,1.1,127,116
+P02766,Transthyretin,transthyretin,4QXV,A,1.12,127,116
+P02766,Transthyretin,transthyretin,4KY2,A,1.13,127,116
+P02766,Transthyretin,transthyretin,4L1T,A,1.16,127,116
+P02787,Transferrin,transferrin,4H0W,A,2.4,679,649
+P02787,Transferrin,transferrin,6CTC,A,2.6,679,649
+P02787,Transferrin,transferrin,5X5P,A,2.7,679,649
+P02787,Transferrin,transferrin,5Y6K,A,2.86,679,649
+P02753,Retinol-binding protein,lipocalin,5NU2,A,1.5,182,174
+P02753,Retinol-binding protein,lipocalin,5NU7,A,1.5,182,174
+P02753,Retinol-binding protein,lipocalin,5NU9,A,1.5,182,174
+P02753,Retinol-binding protein,lipocalin,5NU8,A,1.59,182,174
+P07737,Profilin,profilin,2PBD,P,1.5,139,139
+P07737,Profilin,profilin,8BJJ,C,1.7,139,139
+P07737,Profilin,profilin,2PAV,P,1.8,139,139
+P07737,Profilin,profilin,1FIL,A,2.0,139,139
+P00918,Carbonic anhydrase II,carbonic_anhydrase,3K34,A,0.9,260,257
+P00918,Carbonic anhydrase II,carbonic_anhydrase,3KS3,A,0.9,260,257
+P00918,Carbonic anhydrase II,carbonic_anhydrase,5Y2S,A,0.9,260,257
+P00918,Carbonic anhydrase II,carbonic_anhydrase,4YXI,A,0.96,260,257
+P00915,Carbonic anhydrase I,carbonic_anhydrase,7Q0D,A,1.24,261,257
+P00915,Carbonic anhydrase I,carbonic_anhydrase,6I0J,A,1.35,261,257
+P00915,Carbonic anhydrase I,carbonic_anhydrase,6Y00,A,1.37,261,257
+P00915,Carbonic anhydrase I,carbonic_anhydrase,6F3B,A,1.4,261,257
+P04075,Aldolase A,aldolase,5KY6,A,1.94,363,324
+P04075,Aldolase A,aldolase,1ALD,A,2.0,363,324
+P04075,Aldolase A,aldolase,2ALD,A,2.1,363,324
+P04075,Aldolase A,aldolase,4ALD,A,2.8,363,324
+P00558,Phosphoglycerate kinase,pgk,9FDF,A,1.44,417,413
+P00558,Phosphoglycerate kinase,pgk,9FDN,A,1.58,417,413
+P00558,Phosphoglycerate kinase,pgk,2XE6,A,1.74,417,413
+P00558,Phosphoglycerate kinase,pgk,9FDH,A,1.76,417,413
+P04406,GAPDH,gapdh,6YND,A,1.52,335,333
+P04406,GAPDH,gapdh,1U8F,O,1.75,335,333
+P04406,GAPDH,gapdh,6YNE,A,1.85,335,333
+P04406,GAPDH,gapdh,4WNC,A,1.99,335,333
+P00441,Superoxide dismutase 1,sod,2C9V,A,1.07,153,153
+P00441,Superoxide dismutase 1,sod,2V0A,A,1.15,153,153
+P00441,Superoxide dismutase 1,sod,2C9S,A,1.24,153,153
+P00441,Superoxide dismutase 1,sod,2C9U,A,1.24,153,153
+P04040,Catalase,catalase,8HID,A,2.2,527,479
+P04040,Catalase,catalase,1F4J,A,2.4,527,479
+P04040,Catalase,catalase,1QQW,A,2.75,527,479
+P08758,Annexin A5,annexin,1AVH,A,2.3,320,316
+P08758,Annexin A5,annexin,1AVR,A,2.3,320,316
+P08758,Annexin A5,annexin,2XO3,A,2.3,320,316
+P08758,Annexin A5,annexin,1SAV,A,2.5,320,316

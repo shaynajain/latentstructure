@@ -1,0 +1,15 @@
+{
+  "model": "facebook/esm2_t6_8M_UR50D",
+  "seed": 42,
+  "min_references": 3,
+  "max_references": 4,
+  "max_candidates": 20,
+  "max_resolution": 3.0,
+  "min_length": 60,
+  "max_length": 800,
+  "min_common_coverage": 0.65,
+  "folds": 5,
+  "pca_dim": 32,
+  "probe_c": 1.0,
+  "reference_draws": 150
+}
